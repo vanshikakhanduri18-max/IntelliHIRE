@@ -1,0 +1,901 @@
+company,role,round,difficulty,topic,question_text,source_url
+Amazon,SDE-1,HR,EASY,Background,Walk me through your resume and the projects you are most proud of.,
+Amazon,SDE-1,HR,EASY,Motivation,Why do you want to work at Amazon?,
+Amazon,SDE-1,HR,EASY,Career Goals,Where do you see yourself in five years?,
+Amazon,SDE-1,HR,EASY,Strengths,What are your top strengths and weaknesses as an engineer?,
+Amazon,SDE-1,HR,EASY,Availability,What is your notice period and when could you start?,
+Amazon,SDE-1,HR,EASY,Background,Tell me about yourself and your educational background.,
+Amazon,SDE-1,HR,EASY,Background,"Which programming languages are you most comfortable with, and how long have you used them?",
+Amazon,SDE-1,HR,EASY,Background,"What was your final year project, and what was your role in it?",
+Amazon,SDE-1,HR,EASY,Motivation,What made you choose software engineering as a career?,
+Amazon,SDE-1,HR,EASY,Availability,Are you comfortable working in shifts or being on call if the team requires it?,
+Amazon,SDE-1,HR,EASY,Availability,Do you have any other interviews or offers in progress right now?,
+Amazon,SDE-1,HR,EASY,Relocation,"Which locations would you prefer to work from, and why?",
+Amazon,SDE-1,HR,EASY,Work Style,Do you prefer working independently or as part of a team?,
+Amazon,SDE-1,HR,EASY,Strengths,What would your previous colleagues say is your best quality?,
+Amazon,SDE-1,HR,EASY,Career Goals,What skills do you hope to build in your first year as an SDE?,
+Amazon,SDE-1,HR,EASY,Learning,What do you do outside of work or college to keep yourself technically sharp?,
+Amazon,SDE-1,HR,EASY,Motivation,What do you know about Amazon's products and services beyond the shopping website?,
+Amazon,SDE-1,HR,EASY,Culture Fit,Which Amazon Leadership Principle resonates most with you and why?,
+Amazon,SDE-1,HR,EASY,Background,"Why did you choose your college major, and how has it helped you so far?",
+Amazon,SDE-1,HR,EASY,Availability,"Is there anything that could prevent you from joining on the expected start date, such as pending exams or a bond?",
+Amazon,SDE-1,HR,MEDIUM,Motivation,Why are you leaving your current role or choosing Amazon over other offers you hold?,
+Amazon,SDE-1,HR,MEDIUM,Relocation,Are you open to relocating to another city or country for this role?,
+Amazon,SDE-1,HR,MEDIUM,Compensation,"What are your salary expectations, and how did you arrive at that number?",
+Amazon,SDE-1,HR,MEDIUM,Career Goals,How does an SDE-1 role fit into your long-term career plan?,
+Amazon,SDE-1,HR,MEDIUM,Work Style,Describe the kind of team and management style in which you do your best work.,
+Amazon,SDE-1,HR,MEDIUM,Background,"Why is there a gap in your resume, and what did you do during that time?",
+Amazon,SDE-1,HR,MEDIUM,Motivation,What are you looking for in your next job that your current one does not offer?,
+Amazon,SDE-1,HR,MEDIUM,Compensation,How important is compensation compared with learning and growth when choosing a role?,
+Amazon,SDE-1,HR,MEDIUM,Compensation,Are you comfortable with a compensation structure where a large part is stock units that vest over several years?,
+Amazon,SDE-1,HR,MEDIUM,Availability,"If your employer will not shorten your notice period, how would you handle the transition?",
+Amazon,SDE-1,HR,MEDIUM,Work Style,How do you prefer to receive feedback from a manager?,
+Amazon,SDE-1,HR,MEDIUM,Time Management,How do you organise your day when you have many competing tasks?,
+Amazon,SDE-1,HR,MEDIUM,Career Goals,"Would you prefer to grow as a deep technical expert or move into management, and why?",
+Amazon,SDE-1,HR,MEDIUM,Relocation,"If the team you are matched with is in a different city than you expected, how would you respond?",
+Amazon,SDE-1,HR,MEDIUM,Motivation,What do you want to achieve at Amazon in your first six months?,
+Amazon,SDE-1,HR,MEDIUM,Self Awareness,"Which area of your technical knowledge do you consider weakest, and what are you doing about it?",
+Amazon,SDE-1,HR,MEDIUM,Work Style,How do you handle working with colleagues across different time zones?,
+Amazon,SDE-1,HR,MEDIUM,Background,"Which project on your resume had the biggest technical challenge, and what was your specific contribution?",
+Amazon,SDE-1,HR,MEDIUM,Motivation,What kind of problems excite you most as an engineer?,
+Amazon,SDE-1,HR,MEDIUM,Growth Mindset,How do you decide which new technologies are worth your time to learn?,
+Amazon,SDE-1,HR,HARD,Career Goals,"If you were offered a role on a team with an unfamiliar technology and a lower salary but higher growth, how would you decide?",
+Amazon,SDE-1,HR,HARD,Motivation,Amazon operates with high ownership and long hours at times. How do you sustain performance without burning out?,
+Amazon,SDE-1,HR,HARD,Compensation,Your competing offer pays 20 percent more. How would you weigh it against this opportunity?,
+Amazon,SDE-1,HR,HARD,Self Awareness,Describe a piece of critical feedback that changed how you work.,
+Amazon,SDE-1,HR,HARD,Career Goals,What would make you leave Amazon after two years?,
+Amazon,SDE-1,HR,HARD,Motivation,You have an offer from a startup with more ownership and equity. Why would you still choose Amazon?,
+Amazon,SDE-1,HR,HARD,Career Goals,Suppose you are not promoted when you expected to be. How would you react and what would you do next?,
+Amazon,SDE-1,HR,HARD,Compensation,"If we could only offer a lower base than you asked for, what would it take for you to accept?",
+Amazon,SDE-1,HR,HARD,Work Style,How do you cope with a manager who sets aggressive deadlines you believe are unrealistic?,
+Amazon,SDE-1,HR,HARD,Self Awareness,"What is the biggest professional mistake you have made, and how has it shaped your career choices?",
+Amazon,SDE-1,HR,HARD,Motivation,Why should we hire you over candidates with stronger academic records?,
+Amazon,SDE-1,HR,HARD,Culture Fit,Amazon's culture is known for being demanding. What would you do if you felt it clashed with your values?,
+Amazon,SDE-1,HR,HARD,Career Goals,"Would you pick a prestigious team doing maintenance work or a lesser-known team building something new, and why?",
+Amazon,SDE-1,HR,HARD,Background,You have changed jobs frequently in a short time. How can we be confident you will stay?,
+Amazon,SDE-1,HR,HARD,Availability,"If a critical production launch coincided with an important personal commitment, how would you decide what to do?",
+Amazon,SDE-1,HR,HARD,Self Awareness,How do you know when to ask for help instead of continuing to struggle alone?,
+Amazon,SDE-1,HR,HARD,Adaptability,What would you do in your first ninety days to become productive on a large unfamiliar codebase?,
+Amazon,SDE-1,HR,HARD,Career Goals,"Where do you want to be in ten years, and how does each step at Amazon get you there?",
+Amazon,SDE-1,HR,HARD,Work Style,How do you balance your wish to do things perfectly with the need to deliver on time?,
+Amazon,SDE-1,HR,HARD,Ethics,"If your team took a shortcut you believed harmed customers, what would you do and would you stay on the team?",
+Amazon,SDE-1,TECHNICAL,EASY,Object Oriented Design,Explain the four pillars of object oriented programming with an example.,
+Amazon,SDE-1,TECHNICAL,EASY,Operating Systems,What is the difference between a process and a thread?,
+Amazon,SDE-1,TECHNICAL,EASY,Databases,What is an index in a database and when should you avoid one?,
+Amazon,SDE-1,TECHNICAL,EASY,Networking,What is the difference between TCP and UDP?,
+Amazon,SDE-1,TECHNICAL,EASY,Data Structures,What is the difference between an array and a linked list?,
+Amazon,SDE-1,TECHNICAL,EASY,Object Oriented Design,What is the difference between an abstract class and an interface?,
+Amazon,SDE-1,TECHNICAL,EASY,Object Oriented Design,What is the difference between method overloading and method overriding?,
+Amazon,SDE-1,TECHNICAL,EASY,Operating Systems,What is a system call and why do programs need it?,
+Amazon,SDE-1,TECHNICAL,EASY,Operating Systems,What is the difference between stack memory and heap memory?,
+Amazon,SDE-1,TECHNICAL,EASY,Networking,"What happens, at a high level, when you type a URL into a browser and press Enter?",
+Amazon,SDE-1,TECHNICAL,EASY,Networking,What is DNS and what does it do?,
+Amazon,SDE-1,TECHNICAL,EASY,Databases,What is the difference between a primary key and a foreign key?,
+Amazon,SDE-1,TECHNICAL,EASY,Databases,"What is the difference between DELETE, TRUNCATE and DROP in SQL?",
+Amazon,SDE-1,TECHNICAL,EASY,Databases,What is normalization and why is it used?,
+Amazon,SDE-1,TECHNICAL,EASY,Language Internals,What is the difference between == and equals() in Java?,
+Amazon,SDE-1,TECHNICAL,EASY,Language Internals,What is the difference between a list and a tuple in Python?,
+Amazon,SDE-1,TECHNICAL,EASY,Data Structures,What is the difference between a stack and a queue?,
+Amazon,SDE-1,TECHNICAL,EASY,Networking,"What are the main HTTP methods, and what is the difference between GET and POST?",
+Amazon,SDE-1,TECHNICAL,EASY,Concurrency,What is the difference between synchronous and asynchronous execution?,
+Amazon,SDE-1,TECHNICAL,EASY,Data Structures,What is a binary search tree and what is the time complexity of searching in it?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Databases,Explain the ACID properties and give an example of a transaction that violates isolation.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Operating Systems,"What is a deadlock, and what are the four conditions necessary for it to occur?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Language Internals,"How does a HashMap work internally, and how are collisions handled?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Networking,Explain how HTTPS establishes a secure connection.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Concurrency,What is a race condition and how can you prevent it in a multithreaded program?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Databases,"What is the difference between clustered and non-clustered indexes, and how does each affect read and write performance?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Databases,Explain the different SQL join types and when you would pick each one.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Databases,What is the N+1 query problem and how do you fix it?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Operating Systems,Explain common CPU scheduling algorithms and their trade-offs.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Operating Systems,What is a context switch and why is it expensive?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Networking,Explain how the TCP three-way handshake works and why it is needed.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Networking,"How do REST and gRPC differ, and when would you choose each?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Concurrency,Explain how Python's GIL works and how it affects multithreaded programs.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Language Internals,"What is the difference between checked and unchecked exceptions in Java, and when would you use each?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Concurrency,Why use a thread pool instead of creating a new thread for every task?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Object Oriented Design,Explain the SOLID principles with an example for each.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Object Oriented Design,When would you prefer composition over inheritance?,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Distributed Systems,"What is the difference between horizontal and vertical scaling, and what problems does horizontal scaling introduce?",
+Amazon,SDE-1,TECHNICAL,MEDIUM,Distributed Systems,Explain how consistent hashing works and what problem it solves.,
+Amazon,SDE-1,TECHNICAL,MEDIUM,Caching,"What are common cache eviction and invalidation strategies, and what are the pitfalls of each?",
+Amazon,SDE-1,TECHNICAL,HARD,Databases,Compare SQL and NoSQL databases for an e-commerce order system and justify your choice with consistency trade-offs.,
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,Explain the CAP theorem and how DynamoDB-style systems provide eventual consistency.,
+Amazon,SDE-1,TECHNICAL,HARD,Operating Systems,"How does virtual memory work, and what happens on a page fault?",
+Amazon,SDE-1,TECHNICAL,HARD,Concurrency,"Explain the differences between mutexes, semaphores, and lock-free structures, and when each is appropriate.",
+Amazon,SDE-1,TECHNICAL,HARD,Language Internals,"How does garbage collection work in the JVM, and how would you diagnose a memory leak in production?",
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,How would you achieve exactly-once processing on top of a system that only guarantees at-least-once delivery?,
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,Explain the two-phase commit protocol and why many large-scale systems prefer sagas.,
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,How does the Raft consensus algorithm elect a leader and keep replicated logs consistent?,
+Amazon,SDE-1,TECHNICAL,HARD,Databases,"How do MVCC and lock-based concurrency control differ, and what are their trade-offs?",
+Amazon,SDE-1,TECHNICAL,HARD,Databases,How does a B+ tree index compare with an LSM tree for write-heavy workloads?,
+Amazon,SDE-1,TECHNICAL,HARD,Databases,A query that was fast last month is now slow in production. How would you diagnose and fix it?,
+Amazon,SDE-1,TECHNICAL,HARD,Concurrency,Explain the Java Memory Model and what happens-before guarantees mean for shared variables.,
+Amazon,SDE-1,TECHNICAL,HARD,Concurrency,"What are priority inversion and livelock, and how do you detect and avoid them?",
+Amazon,SDE-1,TECHNICAL,HARD,Operating Systems,"How do blocking I/O, select/poll and epoll differ, and why does it matter for servers with many connections?",
+Amazon,SDE-1,TECHNICAL,HARD,Networking,"How does TCP behave under packet loss, and how do slow start and congestion avoidance respond?",
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,"How do you order events across machines when clocks skew, and what are logical and vector clocks?",
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,"Why is a distributed lock hard to get right, and what are the failure modes of a Redis-based one?",
+Amazon,SDE-1,TECHNICAL,HARD,Language Internals,"How does Python manage memory, and how do reference counting and the cyclic collector interact?",
+Amazon,SDE-1,TECHNICAL,HARD,Distributed Systems,"How do you design idempotent APIs, and why is idempotency critical for payment retries?",
+Amazon,SDE-1,TECHNICAL,HARD,Networking,"How do Layer 4 and Layer 7 load balancers differ, and what are the trade-offs of each?",
+Amazon,SDE-1,CODING,EASY,Arrays,"Given an array of integers and a target, return the indices of the two numbers that add up to the target.",https://leetcode.com/problems/two-sum/
+Amazon,SDE-1,CODING,EASY,Stacks,"Given a string of brackets, determine whether it is valid.",https://leetcode.com/problems/valid-parentheses/
+Amazon,SDE-1,CODING,EASY,Linked Lists,Merge two sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-two-sorted-lists/
+Amazon,SDE-1,CODING,EASY,Arrays,"Given daily stock prices, find the maximum profit from one buy and one sell.",https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+Amazon,SDE-1,CODING,EASY,Strings,Determine whether two strings are anagrams of each other.,https://leetcode.com/problems/valid-anagram/
+Amazon,SDE-1,CODING,EASY,Linked Lists,Reverse a singly linked list.,https://leetcode.com/problems/reverse-linked-list/
+Amazon,SDE-1,CODING,EASY,Strings,Check whether a string is a palindrome considering only alphanumeric characters and ignoring case.,https://leetcode.com/problems/valid-palindrome/
+Amazon,SDE-1,CODING,EASY,Arrays,Determine whether an array contains any duplicate value.,https://leetcode.com/problems/contains-duplicate/
+Amazon,SDE-1,CODING,EASY,Dynamic Programming,Find the contiguous subarray with the largest sum.,https://leetcode.com/problems/maximum-subarray/
+Amazon,SDE-1,CODING,EASY,Dynamic Programming,Count the distinct ways to climb n stairs if you can take one or two steps at a time.,https://leetcode.com/problems/climbing-stairs/
+Amazon,SDE-1,CODING,EASY,Binary Search,Search for a target value in a sorted array in O(log n) time.,https://leetcode.com/problems/binary-search/
+Amazon,SDE-1,CODING,EASY,Trees,Invert a binary tree by swapping the left and right children of every node.,https://leetcode.com/problems/invert-binary-tree/
+Amazon,SDE-1,CODING,EASY,Arrays,"Move all zeroes in an array to the end while keeping the order of the other elements, in place.",https://leetcode.com/problems/move-zeroes/
+Amazon,SDE-1,CODING,EASY,Arrays,Every element in an array appears twice except one. Find the element that appears once using constant extra space.,https://leetcode.com/problems/single-number/
+Amazon,SDE-1,CODING,EASY,Linked Lists,Return the middle node of a singly linked list.,https://leetcode.com/problems/middle-of-the-linked-list/
+Amazon,SDE-1,CODING,EASY,Linked Lists,Detect whether a linked list contains a cycle.,https://leetcode.com/problems/linked-list-cycle/
+Amazon,SDE-1,CODING,EASY,Trees,Find the maximum depth of a binary tree.,https://leetcode.com/problems/maximum-depth-of-binary-tree/
+Amazon,SDE-1,CODING,EASY,Math,Convert a Roman numeral string to an integer.,https://leetcode.com/problems/roman-to-integer/
+Amazon,SDE-1,CODING,EASY,Math,"Given an array containing n distinct numbers from 0 to n, find the one missing number.",https://leetcode.com/problems/missing-number/
+Amazon,SDE-1,CODING,EASY,Strings,Find the longest common prefix among an array of strings.,https://leetcode.com/problems/longest-common-prefix/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,Find the length of the longest substring without repeating characters.,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,"Given an array of intervals, merge all overlapping intervals.",https://leetcode.com/problems/merge-intervals/
+Amazon,SDE-1,CODING,MEDIUM,Graphs,Count the number of islands in a 2D grid of land and water.,https://leetcode.com/problems/number-of-islands/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,Return an array where each element is the product of all other elements without using division.,https://leetcode.com/problems/product-of-array-except-self/
+Amazon,SDE-1,CODING,MEDIUM,Heaps,Return the k most frequent elements in an array.,https://leetcode.com/problems/top-k-frequent-elements/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,Find all unique triplets in an array that sum to zero.,https://leetcode.com/problems/3sum/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,"Given vertical lines of various heights, find two that together with the x-axis hold the most water.",https://leetcode.com/problems/container-with-most-water/
+Amazon,SDE-1,CODING,MEDIUM,Strings,Find the longest palindromic substring in a string.,https://leetcode.com/problems/longest-palindromic-substring/
+Amazon,SDE-1,CODING,MEDIUM,Arrays,Rotate an n by n matrix by 90 degrees clockwise in place.,https://leetcode.com/problems/rotate-image/
+Amazon,SDE-1,CODING,MEDIUM,Binary Search,Search for a target in a sorted array that has been rotated at an unknown pivot.,https://leetcode.com/problems/search-in-rotated-sorted-array/
+Amazon,SDE-1,CODING,MEDIUM,Dynamic Programming,"Given coin denominations and an amount, find the fewest coins needed to make that amount.",https://leetcode.com/problems/coin-change/
+Amazon,SDE-1,CODING,MEDIUM,Graphs,"Given courses and prerequisite pairs, determine whether all courses can be finished.",https://leetcode.com/problems/course-schedule/
+Amazon,SDE-1,CODING,MEDIUM,Graphs,"In a grid of fresh and rotten oranges, find the minutes until all oranges rot, or report that it is impossible.",https://leetcode.com/problems/rotting-oranges/
+Amazon,SDE-1,CODING,MEDIUM,Trees,Return the level order traversal of a binary tree as a list of lists.,https://leetcode.com/problems/binary-tree-level-order-traversal/
+Amazon,SDE-1,CODING,MEDIUM,Trees,Determine whether a binary tree is a valid binary search tree.,https://leetcode.com/problems/validate-binary-search-tree/
+Amazon,SDE-1,CODING,MEDIUM,Trees,Find the lowest common ancestor of two nodes in a binary tree.,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+Amazon,SDE-1,CODING,MEDIUM,Linked Lists,Add two numbers represented by linked lists with digits stored in reverse order.,https://leetcode.com/problems/add-two-numbers/
+Amazon,SDE-1,CODING,MEDIUM,Linked Lists,Remove the nth node from the end of a linked list in one pass.,https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+Amazon,SDE-1,CODING,MEDIUM,Backtracking,Return all possible subsets of an array of distinct integers.,https://leetcode.com/problems/subsets/
+Amazon,SDE-1,CODING,MEDIUM,Heaps,Find the kth largest element in an unsorted array.,https://leetcode.com/problems/kth-largest-element-in-an-array/
+Amazon,SDE-1,CODING,HARD,Arrays,Compute how much rainwater can be trapped given an elevation map.,https://leetcode.com/problems/trapping-rain-water/
+Amazon,SDE-1,CODING,HARD,Heaps,Merge k sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-k-sorted-lists/
+Amazon,SDE-1,CODING,HARD,Design,Design and implement an LRU cache with O(1) get and put.,https://leetcode.com/problems/lru-cache/
+Amazon,SDE-1,CODING,HARD,Strings,Find the smallest substring of s that contains all characters of t.,https://leetcode.com/problems/minimum-window-substring/
+Amazon,SDE-1,CODING,HARD,Graphs,"Find the length of the shortest transformation sequence from a begin word to an end word, changing one letter at a time.",https://leetcode.com/problems/word-ladder/
+Amazon,SDE-1,CODING,HARD,Binary Search,Find the median of two sorted arrays in O(log(m+n)) time.,https://leetcode.com/problems/median-of-two-sorted-arrays/
+Amazon,SDE-1,CODING,HARD,Arrays,"Given an array and a window size k, return the maximum of every sliding window.",https://leetcode.com/problems/sliding-window-maximum/
+Amazon,SDE-1,CODING,HARD,Stacks,Find the area of the largest rectangle in a histogram.,https://leetcode.com/problems/largest-rectangle-in-histogram/
+Amazon,SDE-1,CODING,HARD,Trees,Design an algorithm to serialize a binary tree to a string and deserialize it back.,https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+Amazon,SDE-1,CODING,HARD,Heaps,Design a structure that supports adding numbers from a stream and finding the running median efficiently.,https://leetcode.com/problems/find-median-from-data-stream/
+Amazon,SDE-1,CODING,HARD,Dynamic Programming,Implement regular expression matching with support for the characters . and *.,https://leetcode.com/problems/regular-expression-matching/
+Amazon,SDE-1,CODING,HARD,Dynamic Programming,Compute the minimum number of edits needed to convert one string into another.,https://leetcode.com/problems/edit-distance/
+Amazon,SDE-1,CODING,HARD,Backtracking,Place n queens on an n by n board so that none attack each other and count or return all solutions.,https://leetcode.com/problems/n-queens/
+Amazon,SDE-1,CODING,HARD,Backtracking,Find all words from a dictionary that can be formed in a grid of letters by adjacent cells.,https://leetcode.com/problems/word-search-ii/
+Amazon,SDE-1,CODING,HARD,Linked Lists,Reverse the nodes of a linked list in groups of k.,https://leetcode.com/problems/reverse-nodes-in-k-group/
+Amazon,SDE-1,CODING,HARD,Trees,Find the maximum path sum in a binary tree where a path may start and end at any node.,https://leetcode.com/problems/binary-tree-maximum-path-sum/
+Amazon,SDE-1,CODING,HARD,Arrays,Find the smallest missing positive integer in an unsorted array in O(n) time and O(1) extra space.,https://leetcode.com/problems/first-missing-positive/
+Amazon,SDE-1,CODING,HARD,Dynamic Programming,"Given balloons with values, find the maximum coins collected by bursting them in the best order.",https://leetcode.com/problems/burst-balloons/
+Amazon,SDE-1,CODING,HARD,Graphs,Find the length of the longest strictly increasing path in a matrix.,https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+Amazon,SDE-1,CODING,HARD,Graphs,Find the cheapest flight price from a source to a destination with at most k stops.,https://leetcode.com/problems/cheapest-flights-within-k-stops/
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Rate Limiting,Design a rate limiter for an API.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Parsing,Design a service that parses and validates URLs submitted by users.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Caching,Design a simple in-memory key-value cache with expiry.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Logging,Design a basic logging service for an application.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the class structure for a parking lot system.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the class structure for a tic-tac-toe game.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the classes for an elevator control system in a single building.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the classes for a library management system.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design a vending machine that dispenses products and returns change.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Design,Design a hit counter that returns the number of hits in the last five minutes.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Design,Design a unique ID generator for a single service.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Messaging,Design a simple in-process publish-subscribe message bus.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the data model for a to-do list application.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Design,Design the undo and redo feature of a text editor.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Storage,Design an in-memory file system supporting directories and files.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Design,Design a configuration service that stores and serves feature flags.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the software flow for an ATM.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design a deck of cards library that can be reused for different card games.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Data Modeling,Design the catalog data model for a small online bookstore.,
+Amazon,SDE-1,SYSTEM_DESIGN,EASY,Design,Design a stopwatch and countdown timer library.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design the product search feature for an e-commerce website.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Messaging,"Design a notification service that sends email, SMS, and push messages.",
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Storage,Design a shopping cart service that survives server failures.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a food delivery order tracking system.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Caching,Design a caching layer for product detail pages with high read traffic.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design a URL shortening service such as bit.ly for millions of users.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Messaging,Design a chat application that supports one-to-one and group messaging.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design the driver matching component of a ride-sharing service.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design the news feed of a social network.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Storage,Design an online ticket booking system that prevents double booking.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Storage,Design a file storage and sharing service such as Dropbox.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Autocomplete,Design the typeahead suggestion service for a product search box.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a product review and rating system for an e-commerce site.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design a web crawler that downloads billions of pages.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a coupon and discount service used at checkout.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design a payment processing service for an online store.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design a real-time leaderboard for a mobile game.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Caching,Design a recently viewed items and wishlist service.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Scalability,Design an API gateway that fronts hundreds of internal microservices.,
+Amazon,SDE-1,SYSTEM_DESIGN,MEDIUM,Logging,Design a metrics collection and monitoring dashboard for internal services.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design the Amazon order management system for Prime Day traffic.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a globally distributed key-value store like DynamoDB.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design a real-time inventory system across hundreds of warehouses.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Streaming,Design a video streaming platform such as Prime Video.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed job scheduler that guarantees at-least-once execution.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design Amazon's recommendation engine for the customers who bought this also bought feature.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design the checkout and payment pipeline of an e-commerce platform so that customers are never charged twice.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design a global lightning-deal system that handles a traffic spike without overselling inventory.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed message queue similar to Amazon SQS or Kafka.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Storage,Design an object storage service similar to Amazon S3 with eleven nines of durability.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design a package tracking and delivery routing system for Amazon logistics.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a global content delivery network.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Streaming,Design a real-time fraud detection system for online orders.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a serverless compute service such as AWS Lambda.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Logging,Design a log aggregation and analytics pipeline that ingests petabytes of data per day.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design the backend of a voice assistant such as Alexa.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a throttling and quota platform for a public cloud API used by millions of accounts.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design an order fulfilment orchestration system for robotic warehouses.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Distributed Systems,Design a collaborative document editing system like Google Docs.,
+Amazon,SDE-1,SYSTEM_DESIGN,HARD,Scalability,Design a dynamic pricing engine that updates prices for hundreds of millions of products in near real time.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Leadership Principles,Tell me about a time you disagreed with a teammate and how you resolved it.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Customer Obsession,Tell me about a time you went out of your way to help a customer or user.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Ownership,Tell me about a time you took ownership of a task that was not originally yours.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Learn and Be Curious,Tell me about something new you taught yourself recently.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Deliver Results,Tell me about a goal you achieved that you are proud of.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Customer Obsession,Tell me about a time you received positive feedback from a user or customer.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Ownership,Tell me about a time you noticed something broken and fixed it without being asked.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Learn and Be Curious,Tell me about a time you learned a new technology quickly to finish a project.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Deliver Results,Tell me about a time you met a tight deadline.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Bias for Action,Tell me about a time you started a task without waiting for detailed instructions.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Earn Trust,Tell me about a time a teammate relied on you for something important.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Dive Deep,Tell me about a time you debugged a bug that took much longer than expected.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Invent and Simplify,Tell me about a time you automated a repetitive task.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Insist on Highest Standards,Tell me about a time you improved your own work after reviewing it critically.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Hire and Develop the Best,Tell me about a time you helped a classmate or colleague learn something.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Frugality,"Tell me about a time you achieved a goal with limited time, money or resources.",
+Amazon,SDE-1,BEHAVIORAL,EASY,Have Backbone,Tell me about a time you shared an unpopular opinion in a group discussion.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Think Big,Tell me about a time you aimed for a bigger goal than the one you were assigned.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Are Right A Lot,Tell me about a time you used data rather than intuition to make a choice.,
+Amazon,SDE-1,BEHAVIORAL,EASY,Strive to be Earth's Best Employer,Tell me about a time you helped make your team a more supportive place to work.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Bias for Action,Tell me about a time you had to make a decision quickly with incomplete information.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Dive Deep,Tell me about a time you dug into data or logs to find the root cause of a problem.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Earn Trust,Tell me about a time you made a mistake and how you handled it with your team.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Invent and Simplify,Tell me about a time you simplified a complex process.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Have Backbone,Tell me about a time you disagreed with your manager and committed anyway.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Customer Obsession,Tell me about a time you used customer feedback to change what you were building.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Ownership,"Tell me about a time you owned a project end to end, including the unglamorous parts.",
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Bias for Action,Tell me about a time you took a calculated risk to move faster.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Dive Deep,Tell me about a time metrics looked fine but you suspected something was wrong underneath.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Invent and Simplify,Tell me about a time you came up with a new approach that others had not tried.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Insist on Highest Standards,Tell me about a time you raised the bar on code quality for your team.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Earn Trust,Tell me about a time you had to deliver bad news to a stakeholder.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Have Backbone,Tell me about a time you pushed back on a requirement you believed was wrong.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Deliver Results,Tell me about a time you delivered despite a major obstacle.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Learn and Be Curious,Tell me about a time you realised you lacked knowledge for a task and how you closed the gap.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Hire and Develop the Best,Tell me about a time you mentored someone and what the outcome was.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Frugality,Tell me about a time you reduced cost or effort without hurting quality.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Think Big,Tell me about a time you expanded the scope of a project to create more value.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Are Right A Lot,Tell me about a time you sought out opposing views before making a decision.,
+Amazon,SDE-1,BEHAVIORAL,MEDIUM,Success and Scale Bring Broad Responsibility,Tell me about a time you considered the wider impact of a technical decision on users or the community.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Customer Obsession,Tell me about a time you sacrificed short-term results to do the right thing for a customer.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Ownership,Tell me about a time you failed to meet a commitment and what you changed afterward.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Think Big,Tell me about a time you proposed a bold idea that others doubted.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Insist on Highest Standards,Tell me about a time you refused to ship because quality was not good enough.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Are Right A Lot,Tell me about a time your judgment was wrong on a major decision and what you learned.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Customer Obsession,Tell me about a time you balanced competing customer needs with limited engineering capacity.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Ownership,Tell me about a time you took responsibility for a failure caused by someone else on your team.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Bias for Action,Tell me about a time speed and quality were in direct conflict and how you resolved it.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Dive Deep,Tell me about the most complex production issue you debugged and how you found the root cause.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Invent and Simplify,Tell me about a time you replaced a complicated system with a simpler one despite resistance.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Insist on Highest Standards,Tell me about a time you had to give a senior colleague a hard message about quality.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Earn Trust,Tell me about a time you rebuilt trust after losing it with a teammate or stakeholder.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Have Backbone,Tell me about a time you challenged a decision from a senior leader and the decision did not change.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Frugality,Tell me about a time you delivered a significant result with a fraction of the resources you needed.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Deliver Results,Tell me about a time you led a project through ambiguity and still delivered on time.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Hire and Develop the Best,Tell me about a time you gave tough feedback to an underperforming peer.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Think Big,Tell me about a time you set a vision that required others to change how they worked.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Are Right A Lot,Tell me about a time you changed your mind after being shown new data.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Learn and Be Curious,Tell me about a time you had to become productive in a completely unfamiliar domain under pressure.,
+Amazon,SDE-1,BEHAVIORAL,HARD,Strive to be Earth's Best Employer,Tell me about a time you advocated for a teammate's wellbeing or growth at a cost to your own goals.,
+Google,Software Engineer,HR,EASY,Background,Tell me about yourself and what led you to software engineering.,
+Google,Software Engineer,HR,EASY,Motivation,Why do you want to work at Google?,
+Google,Software Engineer,HR,EASY,Career Goals,What kind of products or problems do you want to work on at Google?,
+Google,Software Engineer,HR,EASY,Strengths,What do you consider your biggest technical strength?,
+Google,Software Engineer,HR,EASY,Availability,When would you be available to join if selected?,
+Google,Software Engineer,HR,EASY,Background,Walk me through your resume and the projects you are most proud of.,
+Google,Software Engineer,HR,EASY,Education,How has your computer science education prepared you for a software engineering role?,
+Google,Software Engineer,HR,EASY,Motivation,What do you know about Google's products that interests you the most?,
+Google,Software Engineer,HR,EASY,Career Goals,Where do you see yourself in five years?,
+Google,Software Engineer,HR,EASY,Work Style,"Do you prefer working alone or in a team, and why?",
+Google,Software Engineer,HR,EASY,Strengths,What would your previous teammates say is your best quality?,
+Google,Software Engineer,HR,EASY,Availability,Are you currently interviewing with other companies?,
+Google,Software Engineer,HR,EASY,Interests,What do you do outside of work to keep your skills sharp?,
+Google,Software Engineer,HR,EASY,Learning,How do you keep up with new technologies and engineering trends?,
+Google,Software Engineer,HR,EASY,Work Style,"Do you prefer to work in an office, remotely, or in a hybrid setup?",
+Google,Software Engineer,HR,EASY,Motivation,What made you apply for the Software Engineer role specifically?,
+Google,Software Engineer,HR,EASY,Background,"Which programming languages are you most comfortable with, and how did you learn them?",
+Google,Software Engineer,HR,EASY,Team Preferences,"Do you have a preference between working on infrastructure, backend, or user-facing products?",
+Google,Software Engineer,HR,EASY,Relocation,Which Google office locations would you consider working from?,
+Google,Software Engineer,HR,EASY,Career Goals,What are you hoping to learn in your first year at Google?,
+Google,Software Engineer,HR,MEDIUM,Motivation,What excites you about Google's engineering culture compared with other companies?,
+Google,Software Engineer,HR,MEDIUM,Team Preferences,"Which kinds of teams or projects would you prefer, and how flexible are you about team matching?",
+Google,Software Engineer,HR,MEDIUM,Relocation,Would you be willing to relocate to a different Google office?,
+Google,Software Engineer,HR,MEDIUM,Career Goals,How do you plan to grow from an engineer into a senior contributor?,
+Google,Software Engineer,HR,MEDIUM,Work Style,How do you prefer to receive feedback from peers and managers?,
+Google,Software Engineer,HR,MEDIUM,Motivation,"Why are you leaving your current role, and what are you looking for next?",
+Google,Software Engineer,HR,MEDIUM,Team Preferences,How would you decide between a team working on a mature product and one on an early-stage bet?,
+Google,Software Engineer,HR,MEDIUM,Work Style,How do you stay productive and aligned with teammates in a distributed team across time zones?,
+Google,Software Engineer,HR,MEDIUM,Career Goals,Would you prefer to grow as a deep technical specialist or move toward people management?,
+Google,Software Engineer,HR,MEDIUM,Compensation,What are your salary expectations for this role?,
+Google,Software Engineer,HR,MEDIUM,Motivation,What would make you leave Google after two years?,
+Google,Software Engineer,HR,MEDIUM,Work Style,How do you handle working under tight deadlines with changing priorities?,
+Google,Software Engineer,HR,MEDIUM,Background,Tell me about a gap or a career change in your resume and what you gained from it.,
+Google,Software Engineer,HR,MEDIUM,Team Preferences,What would your ideal manager be like and how do they support your growth?,
+Google,Software Engineer,HR,MEDIUM,Self Awareness,What kind of work environment do you find least productive?,
+Google,Software Engineer,HR,MEDIUM,Relocation,What factors would affect your decision to move to another country for this job?,
+Google,Software Engineer,HR,MEDIUM,Culture Fit,How do you think about the balance between moving fast and writing high-quality code?,
+Google,Software Engineer,HR,MEDIUM,Career Goals,Which skills do you want to build that your current job does not let you?,
+Google,Software Engineer,HR,MEDIUM,Motivation,How do you decide which projects are worth your time when you have a choice?,
+Google,Software Engineer,HR,MEDIUM,Work Style,"How do you like to work with a manager day to day, and how often do you expect check-ins?",
+Google,Software Engineer,HR,HARD,Self Awareness,Tell me about a weakness that has actually affected your work and how you are addressing it.,
+Google,Software Engineer,HR,HARD,Career Goals,"If you could not work on your preferred team after joining, how would you approach the first year?",
+Google,Software Engineer,HR,HARD,Culture Fit,Google values psychological safety. What does that mean to you and how have you built it?,
+Google,Software Engineer,HR,HARD,Motivation,Why would you give up a stable role or competing offer to join Google?,
+Google,Software Engineer,HR,HARD,Compensation,"How would you weigh compensation, scope of impact, and learning when choosing an offer?",
+Google,Software Engineer,HR,HARD,Compensation,"If our offer is lower than a competing one, how would you decide whether to accept it?",
+Google,Software Engineer,HR,HARD,Career Goals,How would you handle it if your first project at Google had little to do with your interests?,
+Google,Software Engineer,HR,HARD,Culture Fit,Google teams are large and consensus-driven. How do you stay effective when decisions take time?,
+Google,Software Engineer,HR,HARD,Self Awareness,"What feedback have you received that you disagreed with at first, and what did you do about it?",
+Google,Software Engineer,HR,HARD,Motivation,"What is the most important lesson from your career so far, and how will it shape how you work here?",
+Google,Software Engineer,HR,HARD,Team Preferences,"If you were offered a team in a technology you have never used, would you take it and how would you ramp up?",
+Google,Software Engineer,HR,HARD,Career Goals,What would success look like for you at Google at the end of two years?,
+Google,Software Engineer,HR,HARD,Culture Fit,How would you contribute to making a team more inclusive in your first six months?,
+Google,Software Engineer,HR,HARD,Motivation,"Where do you think Google is falling behind competitors, and how could you help?",
+Google,Software Engineer,HR,HARD,Self Awareness,Describe a decision in your career you regret and what it taught you about your priorities.,
+Google,Software Engineer,HR,HARD,Work Style,How do you maintain your own standards when the surrounding team has lower ones?,
+Google,Software Engineer,HR,HARD,Career Goals,Why do you think you are ready for the scope of work expected at Google?,
+Google,Software Engineer,HR,HARD,Relocation,"If your team and manager are in another time zone and city, how would you make that work?",
+Google,Software Engineer,HR,HARD,Compensation,How do you think about equity and long-term vesting compared with cash when evaluating a role?,
+Google,Software Engineer,HR,HARD,Culture Fit,What does being a good citizen of a very large engineering organisation mean to you?,
+Google,Software Engineer,TECHNICAL,EASY,Data Structures,What is the difference between a stack and a queue?,
+Google,Software Engineer,TECHNICAL,EASY,Operating Systems,What is a system call and why is it needed?,
+Google,Software Engineer,TECHNICAL,EASY,Databases,What is the difference between a primary key and a foreign key?,
+Google,Software Engineer,TECHNICAL,EASY,Networking,What is DNS and what does it do?,
+Google,Software Engineer,TECHNICAL,EASY,Complexity,What is Big O notation and why does it matter?,
+Google,Software Engineer,TECHNICAL,EASY,Operating Systems,What is the difference between a process and a thread?,
+Google,Software Engineer,TECHNICAL,EASY,Databases,What is an SQL join and what are the common types?,
+Google,Software Engineer,TECHNICAL,EASY,OOP,What is polymorphism in object-oriented programming?,
+Google,Software Engineer,TECHNICAL,EASY,OOP,What is the difference between an abstract class and an interface?,
+Google,Software Engineer,TECHNICAL,EASY,Networking,What is the difference between TCP and UDP?,
+Google,Software Engineer,TECHNICAL,EASY,Networking,What is the difference between HTTP and HTTPS?,
+Google,Software Engineer,TECHNICAL,EASY,Databases,What is an index in a database and why is it useful?,
+Google,Software Engineer,TECHNICAL,EASY,Data Structures,How does a hash table work?,
+Google,Software Engineer,TECHNICAL,EASY,Operating Systems,What is virtual memory?,
+Google,Software Engineer,TECHNICAL,EASY,Language Internals,What is garbage collection?,
+Google,Software Engineer,TECHNICAL,EASY,Concurrency,What is a race condition?,
+Google,Software Engineer,TECHNICAL,EASY,Databases,What does ACID stand for in database transactions?,
+Google,Software Engineer,TECHNICAL,EASY,OOP,What is encapsulation and why is it useful?,
+Google,Software Engineer,TECHNICAL,EASY,Networking,What is an IP address and what is a subnet?,
+Google,Software Engineer,TECHNICAL,EASY,Data Structures,What is the difference between an array and a linked list?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Networking,What happens when you type a URL into the browser and press enter?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Operating Systems,Explain context switching and its cost.,
+Google,Software Engineer,TECHNICAL,MEDIUM,Databases,What is database normalization and when would you denormalize?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Concurrency,What is the difference between concurrency and parallelism?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Language Internals,"Explain how memory is laid out for a running program, including the stack and heap.",
+Google,Software Engineer,TECHNICAL,MEDIUM,Concurrency,What is a deadlock and what conditions must hold for it to occur?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Databases,Explain the transaction isolation levels and the anomalies each prevents.,
+Google,Software Engineer,TECHNICAL,MEDIUM,Networking,How does the TCP three-way handshake work and why is it needed?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Language Internals,How does garbage collection differ between reference counting and tracing collectors?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Operating Systems,What is paging and how does a TLB speed up address translation?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Distributed Systems,Explain the CAP theorem with a practical example.,
+Google,Software Engineer,TECHNICAL,MEDIUM,Concurrency,What is the difference between a mutex and a semaphore?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Databases,What is the difference between SQL and NoSQL databases and when would you pick each?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Networking,"How do load balancers distribute traffic, and what are the common algorithms?",
+Google,Software Engineer,TECHNICAL,MEDIUM,OOP,Explain the SOLID principles with an example of one.,
+Google,Software Engineer,TECHNICAL,MEDIUM,Networking,How does HTTPS establish a secure connection with TLS?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Operating Systems,How does a CPU cache work and why does locality matter?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Databases,What is the N+1 query problem and how do you avoid it?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Distributed Systems,What is consistent hashing and what problem does it solve?,
+Google,Software Engineer,TECHNICAL,MEDIUM,Language Internals,What is the difference between pass by value and pass by reference?,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,Explain how the Paxos or Raft consensus algorithm works and why it is needed.,
+Google,Software Engineer,TECHNICAL,HARD,Networking,"How does TCP congestion control work, and how does it affect throughput on lossy links?",
+Google,Software Engineer,TECHNICAL,HARD,Databases,Explain how a B-tree index differs from an LSM tree and when you would choose each.,
+Google,Software Engineer,TECHNICAL,HARD,Concurrency,Explain the memory model issues that make double-checked locking unsafe without proper barriers.,
+Google,Software Engineer,TECHNICAL,HARD,Operating Systems,How does the Linux scheduler decide which process to run next?,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,How do vector clocks and Lamport timestamps help order events in a distributed system?,
+Google,Software Engineer,TECHNICAL,HARD,Databases,Explain how MVCC works and what trade-offs it has compared with lock-based concurrency control.,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,How does two-phase commit work and what happens when the coordinator fails?,
+Google,Software Engineer,TECHNICAL,HARD,Concurrency,What are lock-free data structures and how does compare-and-swap enable them?,
+Google,Software Engineer,TECHNICAL,HARD,Operating Systems,"How does the kernel handle a page fault, from the trap to resuming the process?",
+Google,Software Engineer,TECHNICAL,HARD,Networking,How do QUIC and HTTP/3 improve on TCP-based HTTP/2?,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,Explain eventual consistency and how conflicts are resolved with CRDTs.,
+Google,Software Engineer,TECHNICAL,HARD,Databases,How do you choose between sharding strategies and what makes resharding hard?,
+Google,Software Engineer,TECHNICAL,HARD,Language Internals,How does a generational garbage collector work and why does it reduce pause times?,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,"What is a quorum read and write and how do R, W, and N determine consistency?",
+Google,Software Engineer,TECHNICAL,HARD,Operating Systems,Explain how copy-on-write works in fork and why it matters for performance.,
+Google,Software Engineer,TECHNICAL,HARD,Networking,How does BGP route traffic across the internet and what can go wrong?,
+Google,Software Engineer,TECHNICAL,HARD,Concurrency,What is false sharing and how does it hurt multi-threaded performance?,
+Google,Software Engineer,TECHNICAL,HARD,Databases,How does write-ahead logging provide durability and crash recovery?,
+Google,Software Engineer,TECHNICAL,HARD,Distributed Systems,Explain the difference between linearizability and serializability.,
+Google,Software Engineer,CODING,EASY,Arrays,Check whether an array contains any duplicate values.,https://leetcode.com/problems/contains-duplicate/
+Google,Software Engineer,CODING,EASY,Arrays,Move all zeroes in an array to the end while keeping the order of other elements.,https://leetcode.com/problems/move-zeroes/
+Google,Software Engineer,CODING,EASY,Binary Search,Implement binary search on a sorted array.,https://leetcode.com/problems/binary-search/
+Google,Software Engineer,CODING,EASY,Trees,Find the maximum depth of a binary tree.,https://leetcode.com/problems/maximum-depth-of-binary-tree/
+Google,Software Engineer,CODING,EASY,Math,Determine whether an integer is a palindrome without converting it to a string.,https://leetcode.com/problems/palindrome-number/
+Google,Software Engineer,CODING,EASY,Hashing,"Given an array of integers and a target, return the indices of the two numbers that add up to the target.",https://leetcode.com/problems/two-sum/
+Google,Software Engineer,CODING,EASY,Stacks,Check whether a string of brackets is valid and properly nested.,https://leetcode.com/problems/valid-parentheses/
+Google,Software Engineer,CODING,EASY,Linked Lists,Reverse a singly linked list.,https://leetcode.com/problems/reverse-linked-list/
+Google,Software Engineer,CODING,EASY,Linked Lists,Merge two sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-two-sorted-lists/
+Google,Software Engineer,CODING,EASY,Arrays,"Given daily stock prices, find the maximum profit from a single buy and sell.",https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+Google,Software Engineer,CODING,EASY,Strings,Determine whether two strings are anagrams of each other.,https://leetcode.com/problems/valid-anagram/
+Google,Software Engineer,CODING,EASY,Dynamic Programming,Count the distinct ways to climb n stairs taking one or two steps at a time.,https://leetcode.com/problems/climbing-stairs/
+Google,Software Engineer,CODING,EASY,Trees,Invert a binary tree by swapping the left and right children at every node.,https://leetcode.com/problems/invert-binary-tree/
+Google,Software Engineer,CODING,EASY,Linked Lists,Detect whether a linked list contains a cycle.,https://leetcode.com/problems/linked-list-cycle/
+Google,Software Engineer,CODING,EASY,Math,"Given an array where every element appears twice except one, find the single one.",https://leetcode.com/problems/single-number/
+Google,Software Engineer,CODING,EASY,Math,"Given n distinct numbers from 0 to n, find the missing number.",https://leetcode.com/problems/missing-number/
+Google,Software Engineer,CODING,EASY,Strings,Convert a Roman numeral string to an integer.,https://leetcode.com/problems/roman-to-integer/
+Google,Software Engineer,CODING,EASY,Trees,Check whether a binary tree is a mirror of itself.,https://leetcode.com/problems/symmetric-tree/
+Google,Software Engineer,CODING,EASY,Strings,Find the longest common prefix among an array of strings.,https://leetcode.com/problems/longest-common-prefix/
+Google,Software Engineer,CODING,EASY,Math,Count the number of set bits in the binary representation of an unsigned integer.,https://leetcode.com/problems/number-of-1-bits/
+Google,Software Engineer,CODING,MEDIUM,Arrays,"Given an array, find all unique triplets that sum to zero.",https://leetcode.com/problems/3sum/
+Google,Software Engineer,CODING,MEDIUM,Arrays,Find the container that holds the most water given vertical line heights.,https://leetcode.com/problems/container-with-most-water/
+Google,Software Engineer,CODING,MEDIUM,Graphs,"Given course prerequisites, determine whether you can finish all courses.",https://leetcode.com/problems/course-schedule/
+Google,Software Engineer,CODING,MEDIUM,Trees,Validate whether a binary tree is a binary search tree.,https://leetcode.com/problems/validate-binary-search-tree/
+Google,Software Engineer,CODING,MEDIUM,Strings,Group a list of strings so that anagrams appear together.,https://leetcode.com/problems/group-anagrams/
+Google,Software Engineer,CODING,MEDIUM,Sliding Window,Find the length of the longest substring without repeating characters.,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+Google,Software Engineer,CODING,MEDIUM,Graphs,Count the number of islands in a grid of land and water.,https://leetcode.com/problems/number-of-islands/
+Google,Software Engineer,CODING,MEDIUM,Dynamic Programming,Determine whether a string can be segmented into words from a dictionary.,https://leetcode.com/problems/word-break/
+Google,Software Engineer,CODING,MEDIUM,Dynamic Programming,Find the fewest coins needed to make a given amount.,https://leetcode.com/problems/coin-change/
+Google,Software Engineer,CODING,MEDIUM,Arrays,"Return an array where each element is the product of all others, without using division.",https://leetcode.com/problems/product-of-array-except-self/
+Google,Software Engineer,CODING,MEDIUM,Graphs,"Find how long it takes for all oranges in a grid to rot, spreading to adjacent cells each minute.",https://leetcode.com/problems/rotting-oranges/
+Google,Software Engineer,CODING,MEDIUM,Graphs,Deep copy an undirected connected graph.,https://leetcode.com/problems/clone-graph/
+Google,Software Engineer,CODING,MEDIUM,Trees,Return the level order traversal of a binary tree.,https://leetcode.com/problems/binary-tree-level-order-traversal/
+Google,Software Engineer,CODING,MEDIUM,Trees,Find the lowest common ancestor of two nodes in a binary tree.,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+Google,Software Engineer,CODING,MEDIUM,Arrays,Merge all overlapping intervals in a list.,https://leetcode.com/problems/merge-intervals/
+Google,Software Engineer,CODING,MEDIUM,Strings,Find the longest palindromic substring in a string.,https://leetcode.com/problems/longest-palindromic-substring/
+Google,Software Engineer,CODING,MEDIUM,Binary Search,Search for a target in a sorted array that has been rotated at an unknown pivot.,https://leetcode.com/problems/search-in-rotated-sorted-array/
+Google,Software Engineer,CODING,MEDIUM,Heaps,Return the k most frequent elements in an array.,https://leetcode.com/problems/top-k-frequent-elements/
+Google,Software Engineer,CODING,MEDIUM,Dynamic Programming,Count the ways to decode a digit string where A=1 through Z=26.,https://leetcode.com/problems/decode-ways/
+Google,Software Engineer,CODING,MEDIUM,Graphs,"Given a weighted directed graph, find the time for a signal sent from a node to reach all nodes.",https://leetcode.com/problems/network-delay-time/
+Google,Software Engineer,CODING,HARD,Binary Search,Find the median of two sorted arrays in O(log(m+n)) time.,https://leetcode.com/problems/median-of-two-sorted-arrays/
+Google,Software Engineer,CODING,HARD,Dynamic Programming,Compute the minimum number of edits to convert one word into another.,https://leetcode.com/problems/edit-distance/
+Google,Software Engineer,CODING,HARD,Strings,Implement regular expression matching with support for '.' and '*'.,https://leetcode.com/problems/regular-expression-matching/
+Google,Software Engineer,CODING,HARD,Heaps,Design a data structure that supports adding numbers and finding the median of a stream.,https://leetcode.com/problems/find-median-from-data-stream/
+Google,Software Engineer,CODING,HARD,Trees,Find the maximum path sum in a binary tree.,https://leetcode.com/problems/binary-tree-maximum-path-sum/
+Google,Software Engineer,CODING,HARD,Arrays,Compute how much rainwater can be trapped between bars of given heights.,https://leetcode.com/problems/trapping-rain-water/
+Google,Software Engineer,CODING,HARD,Heaps,Merge k sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-k-sorted-lists/
+Google,Software Engineer,CODING,HARD,Graphs,"Find the length of the shortest transformation sequence from one word to another, changing one letter at a time.",https://leetcode.com/problems/word-ladder/
+Google,Software Engineer,CODING,HARD,Stacks,Find the largest rectangle in a histogram.,https://leetcode.com/problems/largest-rectangle-in-histogram/
+Google,Software Engineer,CODING,HARD,Sliding Window,Return the maximum of every window of size k in an array.,https://leetcode.com/problems/sliding-window-maximum/
+Google,Software Engineer,CODING,HARD,Sliding Window,Find the smallest substring of one string that contains all characters of another.,https://leetcode.com/problems/minimum-window-substring/
+Google,Software Engineer,CODING,HARD,Trees,Design an algorithm to serialize and deserialize a binary tree.,https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+Google,Software Engineer,CODING,HARD,Backtracking,Place n queens on an n by n board so that none attack each other and count the solutions.,https://leetcode.com/problems/n-queens/
+Google,Software Engineer,CODING,HARD,Dynamic Programming,Find the length of the longest valid parentheses substring.,https://leetcode.com/problems/longest-valid-parentheses/
+Google,Software Engineer,CODING,HARD,Dynamic Programming,"Given balloons with values, find the maximum coins from bursting them in the best order.",https://leetcode.com/problems/burst-balloons/
+Google,Software Engineer,CODING,HARD,Graphs,Find the longest strictly increasing path in a matrix.,https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+Google,Software Engineer,CODING,HARD,Design,Design and implement a least frequently used cache with O(1) operations.,https://leetcode.com/problems/lfu-cache/
+Google,Software Engineer,CODING,HARD,Arrays,Find the smallest missing positive integer in an unsorted array in O(n) time and O(1) space.,https://leetcode.com/problems/first-missing-positive/
+Google,Software Engineer,CODING,HARD,Strings,Implement wildcard pattern matching with support for '?' and '*'.,https://leetcode.com/problems/wildcard-matching/
+Google,Software Engineer,CODING,HARD,Linked Lists,Reverse the nodes of a linked list k at a time and return the modified list.,https://leetcode.com/problems/reverse-nodes-in-k-group/
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Parsing,Design a URL parser library and describe how you would test it.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Rate Limiting,Design a token bucket rate limiter for a single server.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design the data model for a to-do list application.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Caching,Design an LRU cache component and explain its interface.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Autocomplete,Design a small autocomplete component backed by a trie.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a parking lot system with its main classes.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design the class structure for an elevator controller.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a library management system.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Messaging,Design an in-memory publish-subscribe message broker.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Rate Limiting,Design a sliding window rate limiter for an API.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Structures,Design a key-value store that supports expiring keys.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a vending machine with its states and transitions.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Concurrency,Design a thread-safe bounded blocking queue.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Logging,Design a simple logging library with levels and multiple outputs.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Scheduling,Design a job scheduler that runs tasks at fixed times on one machine.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,"Design the schema for a simple blog with posts, comments, and tags.",
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Caching,Design a simple in-process cache with time-based expiry.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a deck of cards library that supports several card games.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Notifications,Design an email notification component that retries on failure.,
+Google,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a basic hit counter that reports hits in the last five minutes.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,Design a typeahead suggestion service for a search box.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Messaging,Design a chat application supporting one-to-one and group messages.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design a file storage and sharing service like Google Drive at moderate scale.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a calendar service with recurring events and invitations.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Caching,Design a CDN-backed image serving service.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,"Design a notification service that sends push, email, and SMS messages.",
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design a pastebin-like service for sharing text snippets.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,Design a rate limiter that works across a cluster of API servers.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Messaging,Design a distributed message queue with at-least-once delivery.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Social Feed,Design a news feed for a social network.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design an online photo sharing service like Google Photos.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a ride-sharing service's driver matching component.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Search,Design a full-text search for a document collection of ten million documents.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scheduling,Design a distributed cron job scheduler.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design an online ticket booking system that prevents double booking.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Caching,Design a distributed cache with eviction and replication.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Analytics,Design a system that shows real-time dashboard metrics for a web application.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design an e-commerce shopping cart and checkout service.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,Design a service that issues unique IDs across multiple data centers.,
+Google,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design a web-based collaborative to-do app that syncs across devices.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a URL shortening service that handles one billion links.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a web crawler that indexes billions of pages.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design Google Maps routing and live traffic at global scale.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Streaming,"Design YouTube, covering upload, transcoding, and global delivery.",
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a globally consistent distributed database similar to Spanner.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Collaboration,"Design Google Docs real-time collaborative editing, including conflict resolution.",
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Streaming,Design a YouTube view counter that is accurate and scales to millions of views per second.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a search autocomplete system serving billions of queries a day.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,"Design Google Search, covering indexing, ranking, and serving at global scale.",
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed file system similar to GFS or Colossus.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Streaming,Design a live video streaming platform handling millions of concurrent viewers.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed task queue with exactly-once processing semantics.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design Gmail's backend for storing and searching billions of emails.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a globally distributed rate limiter and quota system.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Analytics,Design an ad click aggregation system with near real-time reporting.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed lock service similar to Chubby.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a location-sharing service that tracks millions of moving users in real time.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Storage,"Design a cloud storage sync service with deduplication and versioning, like Google Drive.",
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a metrics monitoring and alerting platform for a large fleet of servers.,
+Google,Software Engineer,SYSTEM_DESIGN,HARD,Machine Learning,Design a recommendation system for YouTube's home page.,
+Google,Software Engineer,BEHAVIORAL,EASY,Collaboration,Tell me about a time you worked well with a team to deliver something.,
+Google,Software Engineer,BEHAVIORAL,EASY,Learning,Tell me about a time you learned a new technology quickly.,
+Google,Software Engineer,BEHAVIORAL,EASY,Communication,Tell me about a time you explained a technical concept to a non-technical person.,
+Google,Software Engineer,BEHAVIORAL,EASY,Initiative,Tell me about a project you started on your own.,
+Google,Software Engineer,BEHAVIORAL,EASY,Feedback,Tell me about a time you received constructive feedback.,
+Google,Software Engineer,BEHAVIORAL,EASY,Collaboration,Tell me about a time you helped a colleague solve a problem.,
+Google,Software Engineer,BEHAVIORAL,EASY,User Focus,Tell me about a time you improved something for a user.,
+Google,Software Engineer,BEHAVIORAL,EASY,Bias to Action,Tell me about a time you fixed a problem without being asked.,
+Google,Software Engineer,BEHAVIORAL,EASY,Humility,Tell me about a time you admitted a mistake to your team.,
+Google,Software Engineer,BEHAVIORAL,EASY,Learning,Tell me about a time you asked for help when you were stuck.,
+Google,Software Engineer,BEHAVIORAL,EASY,Inclusion,Tell me about a time you worked with someone very different from you.,
+Google,Software Engineer,BEHAVIORAL,EASY,Feedback,Tell me about a time you gave feedback to a peer.,
+Google,Software Engineer,BEHAVIORAL,EASY,Time Management,Tell me about a time you met a tight deadline.,
+Google,Software Engineer,BEHAVIORAL,EASY,Initiative,Tell me about a time you took ownership of a task nobody wanted.,
+Google,Software Engineer,BEHAVIORAL,EASY,Communication,Tell me about a time you had to clearly communicate a delay to your team.,
+Google,Software Engineer,BEHAVIORAL,EASY,Teamwork,Tell me about a team project you are proud of and your role in it.,
+Google,Software Engineer,BEHAVIORAL,EASY,Learning,Tell me about a skill you taught yourself and how you applied it.,
+Google,Software Engineer,BEHAVIORAL,EASY,Quality,Tell me about a time you caught a bug before it reached users.,
+Google,Software Engineer,BEHAVIORAL,EASY,Mentoring,Tell me about a time you helped a new team member get started.,
+Google,Software Engineer,BEHAVIORAL,EASY,Googleyness,Tell me about something you did that made your workplace better for others.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Ambiguity,Tell me about a time you had to deliver a project with unclear requirements.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Conflict Resolution,Tell me about a time you and a peer had different technical opinions and how you reached a decision.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Googleyness,Tell me about a time you helped a teammate who was struggling.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Prioritization,Tell me about a time you had to juggle several competing priorities.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Failure,Tell me about a time a project you worked on did not go as planned.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Ambiguity,Tell me about a time you had to make a decision with incomplete information.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Leadership,Tell me about a time you led a small project or a group of peers.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Feedback,Tell me about a time you had to deliver difficult feedback to a colleague.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Bias to Action,Tell me about a time you moved quickly on an opportunity and what you traded off.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,User Focus,Tell me about a time user feedback changed the direction of your work.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Inclusion,Tell me about a time you made sure a quieter voice was heard on your team.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Humility,Tell me about a time someone else's idea was better than yours.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Conflict Resolution,Tell me about a time you disagreed with your manager.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Collaboration,Tell me about a time you worked with another team to meet a shared goal.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Failure,Tell me about a time you missed a deadline and how you handled it.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Prioritization,Tell me about a time you had to say no to a request.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Ownership,Tell me about a time you took responsibility for a production incident.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Learning,Tell me about a time you changed your approach after receiving critical feedback.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Ambiguity,Tell me about a time your project's goals changed midway.,
+Google,Software Engineer,BEHAVIORAL,MEDIUM,Googleyness,Tell me about a time you went beyond your job description to help the team.,
+Google,Software Engineer,BEHAVIORAL,HARD,Ambiguity,Tell me about a time you led an effort with no clear path or precedent and how you created structure.,
+Google,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you influenced a team's direction without having formal authority.,
+Google,Software Engineer,BEHAVIORAL,HARD,Ethics,Tell me about a time you pushed back on a decision because of its impact on users.,
+Google,Software Engineer,BEHAVIORAL,HARD,Conflict Resolution,Tell me about a time a cross-team disagreement blocked progress and how you unblocked it.,
+Google,Software Engineer,BEHAVIORAL,HARD,Failure,Tell me about your biggest professional failure and what you would do differently.,
+Google,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you led without authority through a major technical change.,
+Google,Software Engineer,BEHAVIORAL,HARD,Ambiguity,Tell me about a time you had to define the problem before you could solve it.,
+Google,Software Engineer,BEHAVIORAL,HARD,Ethics,Tell me about a time you raised a concern about privacy or fairness in a product.,
+Google,Software Engineer,BEHAVIORAL,HARD,Humility,Tell me about a time you changed your mind on something important after being strongly convinced otherwise.,
+Google,Software Engineer,BEHAVIORAL,HARD,Inclusion,Tell me about a time you identified bias in a process and changed it.,
+Google,Software Engineer,BEHAVIORAL,HARD,Conflict Resolution,Tell me about a time you had a strong disagreement with a senior leader and what happened.,
+Google,Software Engineer,BEHAVIORAL,HARD,Bias to Action,Tell me about a time you made a risky call quickly and it turned out to be wrong.,
+Google,Software Engineer,BEHAVIORAL,HARD,User Focus,Tell me about a time you gave up a technically elegant solution to serve users better.,
+Google,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you recovered a project that was close to failing.,
+Google,Software Engineer,BEHAVIORAL,HARD,Collaboration,Tell me about a time you built trust with a team that was initially resistant to you.,
+Google,Software Engineer,BEHAVIORAL,HARD,Feedback,Tell me about the hardest feedback you have received and how it changed you.,
+Google,Software Engineer,BEHAVIORAL,HARD,Prioritization,Tell me about a time you cut scope under pressure and how you communicated it.,
+Google,Software Engineer,BEHAVIORAL,HARD,Mentoring,Tell me about a time you helped an underperforming teammate turn things around.,
+Google,Software Engineer,BEHAVIORAL,HARD,Ownership,Tell me about a time you took on a problem that was clearly outside your area of ownership.,
+Google,Software Engineer,BEHAVIORAL,HARD,Failure,Tell me about a time a decision of yours caused harm to a customer or user.,
+Microsoft,Software Engineer,HR,EASY,Background,Tell me about yourself and your journey into tech.,
+Microsoft,Software Engineer,HR,EASY,Motivation,Why do you want to work at Microsoft?,
+Microsoft,Software Engineer,HR,EASY,Career Goals,What are your career goals for the next few years?,
+Microsoft,Software Engineer,HR,EASY,Strengths,What are the strengths you would bring to a Microsoft team?,
+Microsoft,Software Engineer,HR,EASY,Availability,What is your current notice period?,
+Microsoft,Software Engineer,HR,EASY,Background,Walk me through your resume and the projects you are proudest of.,
+Microsoft,Software Engineer,HR,EASY,Education,"What did you study, and how has it prepared you for software engineering?",
+Microsoft,Software Engineer,HR,EASY,Motivation,What excites you most about software engineering as a career?,
+Microsoft,Software Engineer,HR,EASY,Availability,When would you be able to start if you were offered the role?,
+Microsoft,Software Engineer,HR,EASY,Work Style,How do you organize your day when you have several tasks due?,
+Microsoft,Software Engineer,HR,EASY,Strengths,What would your teammates say is your biggest technical strength?,
+Microsoft,Software Engineer,HR,EASY,Weaknesses,What is one weakness you are actively working to improve?,
+Microsoft,Software Engineer,HR,EASY,Motivation,How did you first hear about this role at Microsoft?,
+Microsoft,Software Engineer,HR,EASY,Interests,What do you do outside of work or studies to learn about technology?,
+Microsoft,Software Engineer,HR,EASY,Programming Languages,"Which programming languages are you most comfortable with, and why?",
+Microsoft,Software Engineer,HR,EASY,Career Goals,Where do you see yourself in five years?,
+Microsoft,Software Engineer,HR,EASY,Communication,How would you describe your communication style with teammates?,
+Microsoft,Software Engineer,HR,EASY,Projects,What was your favorite project from an internship or university course?,
+Microsoft,Software Engineer,HR,EASY,Motivation,What do you know about Microsoft's mission?,
+Microsoft,Software Engineer,HR,EASY,Questions for Interviewer,What questions do you have for us about the team or the role?,
+Microsoft,Software Engineer,HR,MEDIUM,Motivation,"Which Microsoft products do you use, and what would you improve about one of them?",
+Microsoft,Software Engineer,HR,MEDIUM,Relocation,Are you open to working from Redmond or another Microsoft location?,
+Microsoft,Software Engineer,HR,MEDIUM,Compensation,What are your compensation expectations for this role?,
+Microsoft,Software Engineer,HR,MEDIUM,Growth Mindset,How do you keep your skills current as technology changes?,
+Microsoft,Software Engineer,HR,MEDIUM,Work Style,"Do you prefer working independently or in a team, and why?",
+Microsoft,Software Engineer,HR,MEDIUM,Compensation,"How does your expected salary compare with your current package, and how flexible are you?",
+Microsoft,Software Engineer,HR,MEDIUM,Relocation,"If the team is in a different city than you prefer, how would you approach relocating?",
+Microsoft,Software Engineer,HR,MEDIUM,Work Style,How do you feel about hybrid work and collaborating across time zones?,
+Microsoft,Software Engineer,HR,MEDIUM,Motivation,Why are you leaving your current role?,
+Microsoft,Software Engineer,HR,MEDIUM,Team Fit,What kind of team culture helps you do your best work?,
+Microsoft,Software Engineer,HR,MEDIUM,Career Goals,Would you rather grow as a deep technical expert or move toward engineering management?,
+Microsoft,Software Engineer,HR,MEDIUM,Motivation,Why a Software Engineer role at Microsoft rather than a similar role at another large tech company?,
+Microsoft,Software Engineer,HR,MEDIUM,Feedback,"How do you like to receive feedback, and how do you act on it?",
+Microsoft,Software Engineer,HR,MEDIUM,Prioritization,How do you decide what to work on when everything seems urgent?,
+Microsoft,Software Engineer,HR,MEDIUM,Growth Mindset,"What is the most recent technology you taught yourself, and why did you choose it?",
+Microsoft,Software Engineer,HR,MEDIUM,Offers,"Do you have other offers or interviews in progress, and how do they affect your timeline?",
+Microsoft,Software Engineer,HR,MEDIUM,Achievements,"What achievement in your career so far are you most proud of, and why?",
+Microsoft,Software Engineer,HR,MEDIUM,Work Style,How do you stay productive and connected when working remotely?,
+Microsoft,Software Engineer,HR,MEDIUM,Mentorship,"Have you mentored others or been mentored, and what did you take from it?",
+Microsoft,Software Engineer,HR,MEDIUM,Role Expectations,What do you expect your first 90 days in this role to look like?,
+Microsoft,Software Engineer,HR,HARD,Growth Mindset,Microsoft emphasizes a growth mindset. How have you applied it when you were out of your depth?,
+Microsoft,Software Engineer,HR,HARD,Career Goals,Where does Microsoft's shift toward cloud and AI fit into your career plans?,
+Microsoft,Software Engineer,HR,HARD,Inclusion,How would you contribute to an inclusive culture on a diverse engineering team?,
+Microsoft,Software Engineer,HR,HARD,Motivation,What would make you choose Microsoft over a startup offer with more equity?,
+Microsoft,Software Engineer,HR,HARD,Self Awareness,"What kind of manager or environment brings out your worst work, and how do you manage that?",
+Microsoft,Software Engineer,HR,HARD,Motivation,Convince me that you would stay at Microsoft for at least three years.,
+Microsoft,Software Engineer,HR,HARD,Compensation,"If our offer is below your expectation but the team is a great fit, how would you decide?",
+Microsoft,Software Engineer,HR,HARD,Career Goals,"How do you think generative AI will change the software engineer's job, and how will you adapt?",
+Microsoft,Software Engineer,HR,HARD,Self Awareness,Describe a career decision you regret and what it taught you.,
+Microsoft,Software Engineer,HR,HARD,Leadership,How would you respond if you were assigned to a project you believe is strategically wrong?,
+Microsoft,Software Engineer,HR,HARD,Growth Mindset,"What does moving from a know-it-all to a learn-it-all culture mean to you, and how would you embody it?",
+Microsoft,Software Engineer,HR,HARD,Trade-offs,Would you take a high-impact but unstable role over a safe maintenance team? Why?,
+Microsoft,Software Engineer,HR,HARD,Retention,What would make you leave Microsoft after joining?,
+Microsoft,Software Engineer,HR,HARD,Self Awareness,"What is the most critical feedback you have received, and do you agree with it?",
+Microsoft,Software Engineer,HR,HARD,Work Style,How do you maintain quality and well-being during a prolonged crunch period?,
+Microsoft,Software Engineer,HR,HARD,Motivation,"Which Microsoft business, such as Azure, Microsoft 365, Xbox or GitHub, would you most want to work on and why?",
+Microsoft,Software Engineer,HR,HARD,Ethics,How should engineers weigh responsible AI concerns against shipping pressure?,
+Microsoft,Software Engineer,HR,HARD,Career Goals,"What does a principal engineer look like to you, and what gaps separate you from that today?",
+Microsoft,Software Engineer,HR,HARD,Work Style,How would you get productive in a large legacy codebase that has no documentation and no clear owner?,
+Microsoft,Software Engineer,HR,HARD,Self Awareness,How do you tell when your confidence in a technical opinion exceeds the evidence for it?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Object Oriented Design,What is polymorphism and how is it implemented in C# or Java?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Databases,"What is the difference between DELETE, TRUNCATE, and DROP in SQL?",
+Microsoft,Software Engineer,TECHNICAL,EASY,Operating Systems,What is the difference between a stack and a heap?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Networking,What is the difference between HTTP and HTTPS?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Data Structures,What is a hash table and what is its average lookup time?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Object Oriented Design,What is the difference between an abstract class and an interface?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Operating Systems,What is the difference between a process and a thread?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Databases,What is the difference between a primary key and a foreign key?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Networking,What is the difference between TCP and UDP?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Language Internals,What is the difference between value types and reference types in C#?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Memory Management,What is garbage collection and why do managed languages use it?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Databases,What is the difference between an INNER JOIN and a LEFT JOIN?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Networking,"What does DNS do, and how does a lookup work at a high level?",
+Microsoft,Software Engineer,TECHNICAL,EASY,Object Oriented Design,"What are encapsulation and inheritance, and how do they differ?",
+Microsoft,Software Engineer,TECHNICAL,EASY,Cloud Basics,"What is the difference between IaaS, PaaS and SaaS?",
+Microsoft,Software Engineer,TECHNICAL,EASY,Data Structures,What is the difference between an array and a linked list?,
+Microsoft,Software Engineer,TECHNICAL,EASY,C++ Internals,What is the difference between a pointer and a reference in C++?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Web APIs,What are the common HTTP methods and what is each one used for?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Databases,What is database normalization and why is it used?,
+Microsoft,Software Engineer,TECHNICAL,EASY,Concurrency,What is a race condition and how can you prevent one?,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Databases,Explain the difference between clustered and non-clustered indexes.,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Concurrency,What is the difference between a mutex and a semaphore?,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Object Oriented Design,Explain the SOLID principles with a short example for each.,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Operating Systems,"How does paging work, and what is thrashing?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Networking,Explain how a load balancer works and the common algorithms it uses.,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Memory Management,"How does garbage collection work in .NET, and what are generations?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,C++ Internals,"Explain RAII and smart pointers in C++, and when to use unique_ptr versus shared_ptr.",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Networking,Walk through what happens when you type a URL into a browser and press Enter.,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Databases,"What are the ACID properties, and how do they differ from BASE?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Concurrency,"What is the difference between lock-based and lock-free approaches, and when would you use each?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Language Internals,"What is the difference between IEnumerable, IQueryable and List in C#?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Cloud Basics,"What is the difference between horizontal and vertical scaling, and what are the limits of each?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Operating Systems,"How does virtual memory differ from physical memory, and what role does the TLB play?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Databases,When would you choose a NoSQL database over a relational one?,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Networking,"How does the TCP three-way handshake work, and how does TCP congestion control behave?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,C++ Internals,What is a virtual function table and how does dynamic dispatch work?,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Web APIs,Explain REST and how it differs from RPC-style APIs such as gRPC.,
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Security,"How do authentication and authorization differ, and where does OAuth 2.0 fit in?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Caching,"What cache eviction policies exist, and how does the cache-aside pattern work?",
+Microsoft,Software Engineer,TECHNICAL,MEDIUM,Cloud Basics,What is the difference between containers and virtual machines?,
+Microsoft,Software Engineer,TECHNICAL,HARD,Concurrency,How would you detect and resolve a deadlock in a production service?,
+Microsoft,Software Engineer,TECHNICAL,HARD,Databases,Explain transaction isolation levels and the anomalies each one prevents.,
+Microsoft,Software Engineer,TECHNICAL,HARD,Distributed Systems,How do you achieve exactly-once semantics in a distributed message processing pipeline?,
+Microsoft,Software Engineer,TECHNICAL,HARD,Language Internals,Explain how async and await work under the hood in C# or JavaScript.,
+Microsoft,Software Engineer,TECHNICAL,HARD,Operating Systems,Explain how a modern operating system handles interrupts and how that affects latency.,
+Microsoft,Software Engineer,TECHNICAL,HARD,Distributed Systems,Explain the CAP theorem and the PACELC extension with real examples.,
+Microsoft,Software Engineer,TECHNICAL,HARD,Memory Management,"How does the .NET large object heap cause fragmentation, and how would you diagnose a memory leak in production?",
+Microsoft,Software Engineer,TECHNICAL,HARD,C++ Internals,"Explain C++ move semantics and perfect forwarding, and the problems they solve.",
+Microsoft,Software Engineer,TECHNICAL,HARD,Databases,"How does MVCC work, and what are its costs in a database like PostgreSQL or SQL Server?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Distributed Systems,"Compare Raft and Paxos for consensus, and describe how Raft handles leader failure.",
+Microsoft,Software Engineer,TECHNICAL,HARD,Operating Systems,"How do memory-mapped files and the page cache interact, and when can they hurt performance?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Concurrency,Explain the memory model concept of happens-before and why volatile is not enough for thread safety.,
+Microsoft,Software Engineer,TECHNICAL,HARD,Networking,"How does TLS 1.3 establish a secure session, and what does forward secrecy protect against?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Databases,"How do B-trees differ from LSM-trees, and which workloads favor each?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Distributed Systems,How do you resolve write conflicts under eventual consistency using vector clocks or CRDTs?,
+Microsoft,Software Engineer,TECHNICAL,HARD,Performance,A service shows high latency only at the 99th percentile. How would you investigate?,
+Microsoft,Software Engineer,TECHNICAL,HARD,Concurrency,"What causes false sharing and cache-line contention, and how do you avoid them?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Cloud Basics,"How would you use retries, circuit breakers and backpressure to make microservices resilient?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Language Internals,"How does the CLR just-in-time compiler work, including tiered compilation?",
+Microsoft,Software Engineer,TECHNICAL,HARD,Distributed Systems,Explain how consistent hashing works and what virtual nodes add.,
+Microsoft,Software Engineer,CODING,EASY,Strings,Reverse a string in place.,https://leetcode.com/problems/reverse-string/
+Microsoft,Software Engineer,CODING,EASY,Linked Lists,Reverse a singly linked list.,https://leetcode.com/problems/reverse-linked-list/
+Microsoft,Software Engineer,CODING,EASY,Arrays,Find the contiguous subarray with the largest sum.,https://leetcode.com/problems/maximum-subarray/
+Microsoft,Software Engineer,CODING,EASY,Dynamic Programming,Count the number of distinct ways to climb a staircase of n steps taking one or two steps at a time.,https://leetcode.com/problems/climbing-stairs/
+Microsoft,Software Engineer,CODING,EASY,Trees,Invert a binary tree.,https://leetcode.com/problems/invert-binary-tree/
+Microsoft,Software Engineer,CODING,EASY,Stacks,"Given a string containing brackets, determine whether the brackets are valid and properly nested.",https://leetcode.com/problems/valid-parentheses/
+Microsoft,Software Engineer,CODING,EASY,Linked Lists,Merge two sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-two-sorted-lists/
+Microsoft,Software Engineer,CODING,EASY,Arrays,"Given an array of integers and a target, return the indices of the two numbers that add up to the target.",https://leetcode.com/problems/two-sum/
+Microsoft,Software Engineer,CODING,EASY,Arrays,"Given daily stock prices, find the maximum profit from buying once and selling later.",https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+Microsoft,Software Engineer,CODING,EASY,Strings,"Check whether a string is a palindrome, considering only alphanumeric characters and ignoring case.",https://leetcode.com/problems/valid-palindrome/
+Microsoft,Software Engineer,CODING,EASY,Arrays,Determine whether an array contains any duplicate value.,https://leetcode.com/problems/contains-duplicate/
+Microsoft,Software Engineer,CODING,EASY,Linked Lists,Return the middle node of a singly linked list.,https://leetcode.com/problems/middle-of-the-linked-list/
+Microsoft,Software Engineer,CODING,EASY,Linked Lists,Detect whether a linked list contains a cycle.,https://leetcode.com/problems/linked-list-cycle/
+Microsoft,Software Engineer,CODING,EASY,Trees,Find the maximum depth of a binary tree.,https://leetcode.com/problems/maximum-depth-of-binary-tree/
+Microsoft,Software Engineer,CODING,EASY,Strings,Determine whether two strings are anagrams of each other.,https://leetcode.com/problems/valid-anagram/
+Microsoft,Software Engineer,CODING,EASY,Arrays,Move all zeroes in an array to the end while keeping the order of the other elements.,https://leetcode.com/problems/move-zeroes/
+Microsoft,Software Engineer,CODING,EASY,Arrays,"Merge two sorted arrays into the first one, which has enough space at its end.",https://leetcode.com/problems/merge-sorted-array/
+Microsoft,Software Engineer,CODING,EASY,Trees,Check whether a binary tree is a mirror image of itself.,https://leetcode.com/problems/symmetric-tree/
+Microsoft,Software Engineer,CODING,EASY,Bit Manipulation,"In an array where every element appears twice except one, find the single element.",https://leetcode.com/problems/single-number/
+Microsoft,Software Engineer,CODING,EASY,Binary Search,Implement binary search on a sorted array and return the index of a target or -1.,https://leetcode.com/problems/binary-search/
+Microsoft,Software Engineer,CODING,MEDIUM,Linked Lists,Add two numbers represented by linked lists of digits.,https://leetcode.com/problems/add-two-numbers/
+Microsoft,Software Engineer,CODING,MEDIUM,Strings,Find the longest palindromic substring in a string.,https://leetcode.com/problems/longest-palindromic-substring/
+Microsoft,Software Engineer,CODING,MEDIUM,Trees,Find the lowest common ancestor of two nodes in a binary tree.,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+Microsoft,Software Engineer,CODING,MEDIUM,Arrays,Rotate an n by n matrix by 90 degrees in place.,https://leetcode.com/problems/rotate-image/
+Microsoft,Software Engineer,CODING,MEDIUM,Dynamic Programming,Find the fewest coins needed to make a given amount.,https://leetcode.com/problems/coin-change/
+Microsoft,Software Engineer,CODING,MEDIUM,Strings,Find the length of the longest substring without repeating characters.,https://leetcode.com/problems/longest-substring-without-repeating-characters/
+Microsoft,Software Engineer,CODING,MEDIUM,Strings,Group a list of strings into sets of anagrams.,https://leetcode.com/problems/group-anagrams/
+Microsoft,Software Engineer,CODING,MEDIUM,Arrays,Find all unique triplets in an array that sum to zero.,https://leetcode.com/problems/3sum/
+Microsoft,Software Engineer,CODING,MEDIUM,Arrays,"Given heights of vertical lines, find two that together with the x-axis hold the most water.",https://leetcode.com/problems/container-with-most-water/
+Microsoft,Software Engineer,CODING,MEDIUM,Trees,Determine whether a binary tree is a valid binary search tree.,https://leetcode.com/problems/validate-binary-search-tree/
+Microsoft,Software Engineer,CODING,MEDIUM,Trees,Return the level-order traversal of a binary tree.,https://leetcode.com/problems/binary-tree-level-order-traversal/
+Microsoft,Software Engineer,CODING,MEDIUM,Matrices,Count the number of islands in a grid of land and water cells.,https://leetcode.com/problems/number-of-islands/
+Microsoft,Software Engineer,CODING,MEDIUM,Arrays,Merge all overlapping intervals in a list of intervals.,https://leetcode.com/problems/merge-intervals/
+Microsoft,Software Engineer,CODING,MEDIUM,Matrices,Return all elements of a matrix in spiral order.,https://leetcode.com/problems/spiral-matrix/
+Microsoft,Software Engineer,CODING,MEDIUM,Linked Lists,Remove the nth node from the end of a linked list in one pass.,https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+Microsoft,Software Engineer,CODING,MEDIUM,Arrays,"Return an array where each element is the product of all other elements, without using division.",https://leetcode.com/problems/product-of-array-except-self/
+Microsoft,Software Engineer,CODING,MEDIUM,Binary Search,Search for a target in a rotated sorted array in O(log n) time.,https://leetcode.com/problems/search-in-rotated-sorted-array/
+Microsoft,Software Engineer,CODING,MEDIUM,Linked Lists,"Reorder a linked list as first, last, second, second-to-last, and so on, in place.",https://leetcode.com/problems/reorder-list/
+Microsoft,Software Engineer,CODING,MEDIUM,Linked Lists,Deep copy a linked list in which each node also has a random pointer.,https://leetcode.com/problems/copy-list-with-random-pointer/
+Microsoft,Software Engineer,CODING,MEDIUM,Matrices,"If an element in a matrix is zero, set its entire row and column to zero in place.",https://leetcode.com/problems/set-matrix-zeroes/
+Microsoft,Software Engineer,CODING,HARD,Trees,Serialize and deserialize a binary tree.,https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+Microsoft,Software Engineer,CODING,HARD,Stacks,Find the largest rectangle in a histogram.,https://leetcode.com/problems/largest-rectangle-in-histogram/
+Microsoft,Software Engineer,CODING,HARD,Dynamic Programming,Find the length of the longest common subsequence of two strings.,https://leetcode.com/problems/longest-common-subsequence/
+Microsoft,Software Engineer,CODING,HARD,Backtracking,Place n queens on an n by n board so that none attack each other.,https://leetcode.com/problems/n-queens/
+Microsoft,Software Engineer,CODING,HARD,Arrays,Find the smallest missing positive integer in an unsorted array in O(n) time and O(1) space.,https://leetcode.com/problems/first-missing-positive/
+Microsoft,Software Engineer,CODING,HARD,Linked Lists,Merge k sorted linked lists into one sorted list.,https://leetcode.com/problems/merge-k-sorted-lists/
+Microsoft,Software Engineer,CODING,HARD,Arrays,"Given an elevation map, compute how much rainwater it can trap.",https://leetcode.com/problems/trapping-rain-water/
+Microsoft,Software Engineer,CODING,HARD,Binary Search,Find the median of two sorted arrays in O(log(m+n)) time.,https://leetcode.com/problems/median-of-two-sorted-arrays/
+Microsoft,Software Engineer,CODING,HARD,Strings,Find the smallest substring of one string that contains all characters of another string.,https://leetcode.com/problems/minimum-window-substring/
+Microsoft,Software Engineer,CODING,HARD,Graphs,"Find the length of the shortest transformation sequence between two words, changing one letter at a time.",https://leetcode.com/problems/word-ladder/
+Microsoft,Software Engineer,CODING,HARD,Dynamic Programming,Compute the minimum number of operations to convert one string into another.,https://leetcode.com/problems/edit-distance/
+Microsoft,Software Engineer,CODING,HARD,Dynamic Programming,Implement regular expression matching with support for dot and star.,https://leetcode.com/problems/regular-expression-matching/
+Microsoft,Software Engineer,CODING,HARD,Queues,Return the maximum of every sliding window of size k over an array.,https://leetcode.com/problems/sliding-window-maximum/
+Microsoft,Software Engineer,CODING,HARD,Trees,Find the maximum path sum in a binary tree where the path can start and end at any node.,https://leetcode.com/problems/binary-tree-maximum-path-sum/
+Microsoft,Software Engineer,CODING,HARD,Linked Lists,Reverse the nodes of a linked list k at a time.,https://leetcode.com/problems/reverse-nodes-in-k-group/
+Microsoft,Software Engineer,CODING,HARD,Design,Implement an LRU cache with O(1) get and put operations.,https://leetcode.com/problems/lru-cache/
+Microsoft,Software Engineer,CODING,HARD,Heaps,Design a data structure that supports adding numbers from a stream and finding their median.,https://leetcode.com/problems/find-median-from-data-stream/
+Microsoft,Software Engineer,CODING,HARD,Dynamic Programming,Implement wildcard pattern matching with support for question mark and star.,https://leetcode.com/problems/wildcard-matching/
+Microsoft,Software Engineer,CODING,HARD,Graphs,"Given a sorted list of words from an alien language, derive the order of its letters.",https://leetcode.com/problems/alien-dictionary/
+Microsoft,Software Engineer,CODING,HARD,Dynamic Programming,Find the length of the longest valid well-formed parentheses substring.,https://leetcode.com/problems/longest-valid-parentheses/
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design the class diagram for an elevator system.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Rate Limiting,Design a simple API throttling component.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Storage,Design a key-value store that fits on a single machine.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Parsing,Design a configuration file parser and loader.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a library management system.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a parking lot system.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Storage,Design a URL shortening service.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Caching,Design an in-memory cache with an eviction policy.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Logging,Design a logging library for an application.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a to-do list application with reminders.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a vending machine as a state machine.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Scalability,Design a unique ID generator.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Configuration,Design a simple feature flag service.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design the classes for a tic-tac-toe game.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Messaging,Design an in-process publish-subscribe event bus.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Structures,Design a hit counter that reports the number of hits in the last five minutes.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Search,Design an autocomplete feature for a search box.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Scheduling,Design a single-machine scheduler that runs jobs at specified times.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design an in-memory file system.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,EASY,Data Modeling,Design a poll and survey service like Microsoft Forms.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,Design a document collaboration feature like real-time editing in Word online.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Messaging,Design a messaging service like Microsoft Teams chat.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design a cloud file sync service like OneDrive.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Notifications,Design an email delivery pipeline like Outlook.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Caching,Design a session management service for a web application with millions of users.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Distributed Systems,Design a presence service that shows online and offline status in Teams.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scheduling,Design a calendar and meeting scheduling service like Outlook Calendar.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Notifications,"Design a notification system that sends push, email and SMS messages.",
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Scalability,Design a web crawler.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Networking,Design an API gateway for a set of microservices.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Search,Design a document search service for an enterprise product like SharePoint.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Search,Design a search suggestion service like the one in Bing.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Messaging,Design an activity feed for a collaboration product.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Security,Design a file sharing and permission system with shareable links.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a real-time leaderboard for Xbox games.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Messaging,Design a background job queue with worker processes and retries.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Data Modeling,Design a pull request and code review system like GitHub.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Experimentation,Design an A/B testing platform.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Monitoring,Design a metrics monitoring and alerting system like Azure Monitor.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,MEDIUM,Storage,Design a media upload and processing pipeline backed by a CDN.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a video conferencing system like Teams for hundreds of thousands of concurrent meetings.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a cloud object storage service like Azure Blob Storage.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a distributed lock service with fault tolerance.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a global telemetry ingestion and analytics pipeline.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a multi-region deployment and update system for a cloud service with zero downtime.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design Xbox matchmaking for millions of concurrent players with latency-aware region selection.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Storage,Design a chunk-based upload and deduplication service for exabyte-scale file storage.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a globally distributed database like Azure Cosmos DB with tunable consistency.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Security,Design a global identity and authentication service like Microsoft Entra ID.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a large language model inference platform like Azure OpenAI with GPU scheduling and quotas.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Networking,Design a global content delivery and load balancing service like Azure Front Door.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Messaging,Design a distributed message broker like Azure Service Bus or Kafka.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Search,Design the indexing and serving architecture of a web search engine like Bing.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a virtual machine placement and resource allocation system for a cloud like Azure.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Distributed Systems,Design a durable workflow orchestration service like Azure Durable Functions.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Security,Design a global spam and malware filtering system for Outlook.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Scalability,Design a live streaming platform with chat for millions of simultaneous viewers.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Billing,Design a usage metering and billing system for a cloud platform.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Storage,Design a global package registry like NuGet with supply-chain security.,
+Microsoft,Software Engineer,SYSTEM_DESIGN,HARD,Reliability,Design a backup and disaster recovery system for petabyte-scale enterprise data across regions.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Teamwork,Tell me about a time you worked with a team to solve a problem.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Customer Focus,Tell me about a time you made a change based on user feedback.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Growth Mindset,Tell me about a time you learned from a mistake.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Time Management,Tell me about a time you had to meet a tight deadline.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Initiative,Tell me about a time you volunteered for extra responsibility.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Collaboration,Tell me about a time you helped a teammate who was struggling.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Growth Mindset,Tell me about a time you learned a new technology quickly.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Customer Focus,Tell me about a time you went above and beyond for a user or customer.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Adaptability,Tell me about a time you had to adjust to a change at short notice.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Growth Mindset,Tell me about a time you asked for help when you were stuck.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Inclusion,Tell me about a time you worked with someone very different from you.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,One Microsoft,Tell me about a time you shared knowledge or code with another team.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Growth Mindset,Tell me about a time you received constructive feedback and what you did with it.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Ownership,Tell me about a project you owned from start to finish.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Communication,Tell me about a time you explained a technical idea to a non-technical person.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Problem Solving,Tell me about a time you debugged a difficult problem.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Collaboration,Tell me about a time you gave a teammate helpful feedback.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Goal Setting,Tell me about a goal you set for yourself and how you achieved it.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Continuous Improvement,Tell me about a time you improved a process or tool you were using.,
+Microsoft,Software Engineer,BEHAVIORAL,EASY,Customer Focus,Tell me about a time you tested your work from a user's point of view.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Growth Mindset,Tell me about a time you took on a task outside your comfort zone.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Inclusion,Tell me about a time you included a perspective that was being overlooked.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Conflict Resolution,Tell me about a time you had a conflict with a coworker and how you handled it.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Customer Focus,Tell me about a time you advocated for a customer need against internal priorities.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Adaptability,Tell me about a time your project requirements changed midway.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Growth Mindset,Tell me about a time you failed to meet a goal and what you changed afterward.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Inclusion,Tell me about a time you made a teammate feel included or heard in a meeting.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Customer Focus,Tell me about a time you used data or research to understand customer needs.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,One Microsoft,Tell me about a time you collaborated across teams to deliver something.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Adaptability,Tell me about a time you had to learn something unfamiliar to meet a deadline.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Prioritization,Tell me about a time you had to juggle competing priorities.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Growth Mindset,Tell me about a time you changed your mind after hearing a different opinion.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Influence,Tell me about a time you convinced others to adopt your idea without formal authority.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Accountability,Tell me about a time you took responsibility for a problem that was not clearly yours.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Customer Focus,Tell me about a time you handled a production issue that affected users.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Inclusion,Tell me about a time you made your work or product more accessible.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Mentoring,Tell me about a time you helped a junior colleague grow.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Ambiguity,Tell me about a time you made progress with unclear requirements.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Innovation,Tell me about a time you proposed a new approach that improved results.,
+Microsoft,Software Engineer,BEHAVIORAL,MEDIUM,Collaboration,Tell me about a time you worked with a remote or distributed team.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Growth Mindset,Tell me about a time you failed publicly and how you rebuilt trust.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Inclusion,Tell me about a time you changed your approach after realizing your own bias.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you drove alignment between teams with competing goals.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Customer Focus,Tell me about a time you turned around a dissatisfied customer or stakeholder.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Ethics,Tell me about a time you raised a concern about quality or integrity when it was unpopular to do so.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Growth Mindset,Tell me about the biggest professional failure you have had and how it changed the way you work.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,One Microsoft,Tell me about a time you broke down silos between teams that did not trust each other.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Inclusion,Tell me about a time you challenged a team norm that excluded some people.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Customer Focus,Tell me about a time you pushed back on a deadline or feature to protect the customer experience.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Adaptability,Tell me about a time you pivoted a project after significant sunk effort.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you led a team through a crisis or major outage.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Stakeholder Management,Tell me about a time you had to deliver an unwelcome message to a senior stakeholder.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Ambiguity,Tell me about a time you made a high-stakes decision with incomplete information.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Growth Mindset,Tell me about a time you were wrong about a technical decision and what it cost.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Leadership,Tell me about a time you turned around an underperforming teammate or team.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Trust,Tell me about a time you protected user privacy or security even though it slowed delivery.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Collaboration,Tell me about a time you inherited a struggling project and got it back on track.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Growth Mindset,Tell me about a time you had to unlearn an approach that had worked well in the past.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Inclusion,Tell me about a time you helped build a more inclusive hiring or team process.,
+Microsoft,Software Engineer,BEHAVIORAL,HARD,Customer Focus,Tell me about a time you discovered a customer need nobody had asked for and acted on it.,
